@@ -3,7 +3,7 @@
 一个**纯前端**的 SQLite 数据库网页查看器：不用安装任何软件，浏览器里打开 `.db` 文件即可浏览表结构、数据与视图，并支持编辑与多种格式导出。
 
 - 在线地址：[https://ming-a1.github.io/AiCode/](https://ming-a1.github.io/AiCode/)
-- 当前版本：**v1.4.1**
+- 当前版本：**v1.4.2**
 - 技术栈：原生 HTML / CSS / JavaScript + sql.js（WebAssembly 版 SQLite）
 
 ## 核心特性
